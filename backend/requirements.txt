@@ -1,0 +1,8 @@
+fastapi
+motor
+uvicorn
+pydantic
+pydantic[email]
+bcrypt==4.0.1
+passlib[bcrypt]
+python-multipart
